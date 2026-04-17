@@ -32,7 +32,7 @@ export const Stats = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-base-50 to-base-100 py-12 px-4">
+    <div className="min-h-screen bg-base-50 py-12 px-4">
       <div className="max-w-6xl mx-auto">
         {/* Header */}
         <div className="mb-12">
@@ -43,7 +43,7 @@ export const Stats = () => {
         {/* Stats Overview */}
         <div className="grid grid-cols-1 md:grid-cols-4 gap-6 mb-12">
           {/* Total */}
-          <div className="card bg-white shadow">
+          <div className="card bg-base-100 shadow">
             <div className="card-body p-6">
               <p className="text-sm text-base-content/70 uppercase font-semibold">Total Interactions</p>
               <p className="text-4xl font-bold text-primary mt-3">{totalInteractions}</p>
@@ -51,7 +51,7 @@ export const Stats = () => {
           </div>
 
           {/* Calls */}
-          <div className="card bg-white shadow">
+          <div className="card bg-base-100 shadow">
             <div className="card-body p-6">
               <div className="flex items-center gap-2 mb-3">
                 <div className="w-3 h-3 rounded-full" style={{ backgroundColor: '#3b82f6' }}></div>
@@ -67,7 +67,7 @@ export const Stats = () => {
           </div>
 
           {/* Texts */}
-          <div className="card bg-white shadow">
+          <div className="card bg-base-100 shadow">
             <div className="card-body p-6">
               <div className="flex items-center gap-2 mb-3">
                 <div className="w-3 h-3 rounded-full" style={{ backgroundColor: '#06b6d4' }}></div>
@@ -83,7 +83,7 @@ export const Stats = () => {
           </div>
 
           {/* Videos */}
-          <div className="card bg-white shadow">
+          <div className="card bg-base-100 shadow">
             <div className="card-body p-6">
               <div className="flex items-center gap-2 mb-3">
                 <div className="w-3 h-3 rounded-full" style={{ backgroundColor: '#10b981' }}></div>
@@ -100,7 +100,7 @@ export const Stats = () => {
         </div>
 
         {/* Chart */}
-        <div className="card bg-white shadow">
+        <div className="card bg-base-100 shadow">
           <div className="card-body p-8">
             <h2 className="text-2xl font-bold text-base-content mb-8">Interaction Distribution</h2>
             

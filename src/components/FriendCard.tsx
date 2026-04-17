@@ -26,7 +26,7 @@ export const FriendCard = ({ friend }: FriendCardProps) => {
 
   return (
     <Link to={`/friend/${friend.id}`}>
-      <div className="card bg-white shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 cursor-pointer h-full">
+      <div className="card bg-base-100 shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 cursor-pointer h-full">
         {/* Friend Image */}
         <figure className="px-4 pt-4 h-48 overflow-hidden rounded-t-2xl">
           <img

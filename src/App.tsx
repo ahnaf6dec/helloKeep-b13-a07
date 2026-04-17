@@ -7,10 +7,10 @@ function App() {
   return (
     <TimelineProvider>
       <Router>
-        <div className="flex flex-col min-h-screen bg-white">
+        <div className="flex flex-col min-h-screen bg-base-100 text-base-content">
           <Navbar />
           
-          <main className="flex-grow">
+          <main className="flex-grow bg-base-50">
             <Routes>
               <Route path="/" element={<Home />} />
               <Route path="/friend/:id" element={<FriendDetail />} />

@@ -3,7 +3,7 @@ import { AlertCircle } from 'lucide-react';
 
 export const NotFound = () => {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-base-50 to-base-100 flex items-center justify-center px-4">
+    <div className="min-h-screen bg-base-50 flex items-center justify-center px-4">
       <div className="text-center">
         <div className="flex justify-center mb-6">
           <div className="relative">

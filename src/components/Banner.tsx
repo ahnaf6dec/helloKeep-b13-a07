@@ -18,7 +18,7 @@ export const Banner = ({ friends }: BannerProps) => {
   ];
 
   return (
-    <div className="bg-gradient-to-br from-primary/10 to-primary-focus/10 py-12 px-4">
+    <div className="bg-primary/5 py-12 px-4">
       <div className="max-w-7xl mx-auto">
         {/* Title & Subtitle */}
         <div className="text-center mb-12">
@@ -33,7 +33,7 @@ export const Banner = ({ friends }: BannerProps) => {
         {/* Summary Cards */}
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {summaryCards.map((card, index) => (
-            <div key={index} className="card bg-white shadow-md hover:shadow-lg transition-shadow">
+            <div key={index} className="card bg-base-100 shadow-md hover:shadow-lg transition-shadow">
               <div className="card-body p-6">
                 <div className={`w-12 h-12 rounded-lg ${card.color}/20 flex items-center justify-center mb-3`}>
                   <span className={`text-2xl font-bold ${card.textColor}`}>{card.value}</span>

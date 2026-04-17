@@ -45,7 +45,7 @@ export const FriendDetail = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-base-50 to-base-100 py-8 px-4">
+    <div className="min-h-screen bg-base-50 py-8 px-4">
       <Toaster position="top-right" />
       
       <div className="max-w-7xl mx-auto">
@@ -61,7 +61,7 @@ export const FriendDetail = () => {
           {/* Left Column - Friend Info */}
           <div className="lg:col-span-1">
             {/* Profile Card */}
-            <div className="card bg-white shadow-lg">
+            <div className="card bg-base-100 shadow-lg">
               <div className="card-body p-6">
                 {/* Avatar */}
                 <div className="flex justify-center mb-4">
@@ -124,7 +124,7 @@ export const FriendDetail = () => {
             {/* Stats Cards */}
             <div className="grid grid-cols-3 gap-4">
               {/* Days Since Contact */}
-              <div className="card bg-white shadow">
+              <div className="card bg-base-100 shadow">
                 <div className="card-body p-4">
                   <p className="text-xs text-base-content/70 uppercase font-semibold">Days Since Contact</p>
                   <p className="text-3xl font-bold text-primary mt-2">{friend.days_since_contact}</p>
@@ -132,7 +132,7 @@ export const FriendDetail = () => {
               </div>
 
               {/* Goal */}
-              <div className="card bg-white shadow">
+              <div className="card bg-base-100 shadow">
                 <div className="card-body p-4">
                   <p className="text-xs text-base-content/70 uppercase font-semibold">Goal (days)</p>
                   <p className="text-3xl font-bold text-info mt-2">{friend.goal}</p>
@@ -140,7 +140,7 @@ export const FriendDetail = () => {
               </div>
 
               {/* Next Due Date */}
-              <div className="card bg-white shadow">
+              <div className="card bg-base-100 shadow">
                 <div className="card-body p-4">
                   <p className="text-xs text-base-content/70 uppercase font-semibold">Next Due</p>
                   <p className="text-sm font-bold text-warning mt-2">{friend.next_due_date}</p>
@@ -149,7 +149,7 @@ export const FriendDetail = () => {
             </div>
 
             {/* Relationship Goal Card */}
-            <div className="card bg-white shadow">
+            <div className="card bg-base-100 shadow">
               <div className="card-body">
                 <div className="flex items-center justify-between mb-4">
                   <div className="flex items-center gap-3">
@@ -181,7 +181,7 @@ export const FriendDetail = () => {
             </div>
 
             {/* Quick Check-In Card */}
-            <div className="card bg-white shadow">
+            <div className="card bg-base-100 shadow">
               <div className="card-body">
                 <h3 className="font-bold text-lg text-base-content mb-4">Quick Check-In</h3>
                 <div className="grid grid-cols-3 gap-3">

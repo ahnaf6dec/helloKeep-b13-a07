@@ -22,7 +22,7 @@ export const Home = () => {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-base-50 to-base-100">
+    <div className="min-h-screen bg-base-50 text-base-content">
       {/* Banner Section */}
       <Banner friends={friends} />
 

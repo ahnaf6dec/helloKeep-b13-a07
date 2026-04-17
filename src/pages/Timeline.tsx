@@ -38,7 +38,7 @@ export const Timeline = () => {
   };
 
   return (
-    <div className="min-h-screen bg-gradient-to-b from-base-50 to-base-100 py-12 px-4">
+    <div className="min-h-screen bg-base-50 py-12 px-4">
       <div className="max-w-4xl mx-auto">
         {/* Header */}
         <div className="mb-8">
@@ -47,7 +47,7 @@ export const Timeline = () => {
         </div>
 
         {/* Filter Section */}
-        <div className="card bg-white shadow mb-8">
+        <div className="card bg-base-100 shadow mb-8">
           <div className="card-body p-6">
             <div className="flex items-center gap-3 mb-4">
               <Filter size={20} className="text-primary" />
@@ -90,7 +90,7 @@ export const Timeline = () => {
                 )}
 
                 {/* Timeline Entry */}
-                <div className="card bg-white shadow hover:shadow-lg transition-shadow">
+                <div className="card bg-base-100 shadow hover:shadow-lg transition-shadow">
                   <div className="card-body p-6 flex flex-row items-start gap-4">
                     {/* Icon */}
                     <div className={`flex-shrink-0 w-14 h-14 rounded-full ${getTypeColor(entry.type)} flex items-center justify-center`}>
