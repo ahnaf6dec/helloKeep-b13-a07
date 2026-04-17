@@ -2,7 +2,7 @@ import { useParams, useNavigate } from 'react-router-dom';
 import { Mail, Phone, MessageCircle, Video, Clock, Target, ArchiveRestore, Trash2, Edit2 } from 'lucide-react';
 import { useState, useEffect } from 'react';
 import { Toaster, toast } from 'sonner';
-import { Friend, InteractionType } from '../types';
+import type { Friend, InteractionType } from '../types';
 import { useTimeline } from '../context/TimelineContext';
 import friendsData from '../data/friends.json';
 
@@ -13,7 +13,7 @@ export const FriendDetail = () => {
   const { addEntry } = useTimeline();
 
   useEffect(() => {
-    const foundFriend = friendsData.find(f => f.id === Number(id));
+    const foundFriend = (friendsData as Friend[]).find(f => f.id === Number(id));
     if (!foundFriend) {
       navigate('/404');
     } else {

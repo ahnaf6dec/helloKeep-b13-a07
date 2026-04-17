@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Banner, FriendCard, Loading } from '../components';
-import { Friend } from '../types';
+import type { Friend } from '../types';
 import friendsData from '../data/friends.json';
 
 export const Home = () => {
@@ -10,7 +10,7 @@ export const Home = () => {
   useEffect(() => {
     // Simulate loading delay
     const timer = setTimeout(() => {
-      setFriends(friendsData);
+      setFriends(friendsData as Friend[]);
       setLoading(false);
     }, 800);
 

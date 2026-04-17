@@ -1,4 +1,4 @@
-import { Heart, Github, Mail } from 'lucide-react';
+import { Heart, Mail } from 'lucide-react';
 
 export const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -34,9 +34,6 @@ export const Footer = () => {
             <div className="flex gap-3">
               <a href="#" className="p-2 rounded-full bg-base-200 text-base-content/70 hover:bg-primary hover:text-white transition">
                 <Mail size={18} />
-              </a>
-              <a href="#" className="p-2 rounded-full bg-base-200 text-base-content/70 hover:bg-primary hover:text-white transition">
-                <Github size={18} />
               </a>
             </div>
           </div>

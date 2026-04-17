@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Phone, MessageCircle, Video, Filter } from 'lucide-react';
 import { useTimeline } from '../context/TimelineContext';
-import { InteractionType } from '../types';
+import type { InteractionType } from '../types';
 
 export const Timeline = () => {
   const { entries } = useTimeline();

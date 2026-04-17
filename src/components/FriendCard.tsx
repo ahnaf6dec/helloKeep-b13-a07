@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Friend } from '../types';
+import type { Friend } from '../types';
 
 interface FriendCardProps {
   friend: Friend;

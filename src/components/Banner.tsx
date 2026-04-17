@@ -1,5 +1,5 @@
 import { UserPlus } from 'lucide-react';
-import { Friend } from '../types';
+import type { Friend } from '../types';
 
 interface BannerProps {
   friends: Friend[];
